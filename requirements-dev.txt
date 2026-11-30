@@ -1,0 +1,5 @@
+Pillow>=11,<14
+psutil>=6,<8
+pypdf>=5,<7
+pywebview>=6.2,<7
+pythonnet>=3.2,<4

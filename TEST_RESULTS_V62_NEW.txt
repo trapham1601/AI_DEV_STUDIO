@@ -1,0 +1,15 @@
+test_actual_timeout_not_success (test_v62.V62.test_actual_timeout_not_success) ... ok
+test_build_and_test_requires_both (test_v62.V62.test_build_and_test_requires_both) ... ok
+test_exact_prompt_routes_to_real_verification (test_v62.V62.test_exact_prompt_routes_to_real_verification) ... ok
+test_intent_no_edit_or_question (test_v62.V62.test_intent_no_edit_or_question) ... ok
+test_no_fake_react_arduino_missing_board (test_v62.V62.test_no_fake_react_arduino_missing_board) ... ok
+test_permission_no_escalation (test_v62.V62.test_permission_no_escalation) ... ok
+test_real_failure_not_success (test_v62.V62.test_real_failure_not_success) ... ok
+test_real_worker_test_no_model (test_v62.V62.test_real_worker_test_no_model) ... ok
+test_receipt_not_extendable (test_v62.V62.test_receipt_not_extendable) ... ok
+test_unverified_model_summary_not_in_chat (test_v62.V62.test_unverified_model_summary_not_in_chat) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 3.390s
+
+OK

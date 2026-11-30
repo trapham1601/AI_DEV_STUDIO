@@ -1,0 +1,1 @@
+PASS: App.dispatch -> actual worker subprocess -> actual unittest -> host-owned receipt -> status lookup; zero AI calls, no push.

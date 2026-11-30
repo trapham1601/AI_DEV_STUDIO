@@ -1,0 +1,10 @@
+test_copy_and_selection_hooks (test_v61.V61.test_copy_and_selection_hooks) ... ok
+test_help_entries_match_goal_dispatch (test_v61.V61.test_help_entries_match_goal_dispatch) ... ok
+test_native_select_enabled_and_drag_scoped (test_v61.V61.test_native_select_enabled_and_drag_scoped) ... ok
+test_all_python_path_text_io_is_explicit (test_utf8.UTF8Regression.test_all_python_path_text_io_is_explicit) ... ok
+test_utf8_report_and_sources (test_utf8.UTF8Regression.test_utf8_report_and_sources) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.330s
+
+OK

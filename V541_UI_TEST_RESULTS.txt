@@ -1,0 +1,1 @@
+Provider selection, enable, role assignment, pending badge, manual prompt, invalid JSON rejection, valid submission: OK. Chromium page errors: 0

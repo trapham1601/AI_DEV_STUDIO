@@ -1,0 +1,1 @@
+Chromium: Goal objective + status visible, Enter sends /goal pause and /goal resume, real App dispatch, no JS errors. No inference.

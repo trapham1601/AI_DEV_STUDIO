@@ -1,0 +1,19 @@
+{
+  "models": {
+    "architect": "gemma3:4b",
+    "coder": "qwen2.5-coder:7b",
+    "debugger": "deepseek-r1:7b",
+    "tester": "qwen3:4b"
+  },
+  "num_ctx": 8192,
+  "max_output_tokens": 2048,
+  "context_chars": 8500,
+  "cpu_only": false,
+  "max_calls": 80,
+  "steps_per_stage": 8,
+  "command_timeout_seconds": 180,
+  "inference_timeout_seconds": 420,
+  "inference_idle_timeout_seconds": 60,
+  "inference_retries": 1,
+  "keep_alive": "10m"
+}

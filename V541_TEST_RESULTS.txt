@@ -1,0 +1,10 @@
+test_actual_http_manual_reply_and_schema (test_v541.V541.test_actual_http_manual_reply_and_schema) ... ok
+test_cancel_releases_worker_without_success (test_v541.V541.test_cancel_releases_worker_without_success) ... ok
+test_desktop_submission_requires_confirmation (test_v541.V541.test_desktop_submission_requires_confirmation) ... ok
+test_manual_configuration_consent (test_v541.V541.test_manual_configuration_consent) ... ok
+test_no_automatic_network_or_process_and_timeout (test_v541.V541.test_no_automatic_network_or_process_and_timeout) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.540s
+
+OK

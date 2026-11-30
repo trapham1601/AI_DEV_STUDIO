@@ -1,0 +1,89 @@
+test_actual_timeout_not_success (test_v62.V62.test_actual_timeout_not_success) ... ok
+test_build_and_test_requires_both (test_v62.V62.test_build_and_test_requires_both) ... ok
+test_exact_prompt_routes_to_real_verification (test_v62.V62.test_exact_prompt_routes_to_real_verification) ... ok
+test_intent_no_edit_or_question (test_v62.V62.test_intent_no_edit_or_question) ... ok
+test_no_fake_react_arduino_missing_board (test_v62.V62.test_no_fake_react_arduino_missing_board) ... ok
+test_permission_no_escalation (test_v62.V62.test_permission_no_escalation) ... ok
+test_real_failure_not_success (test_v62.V62.test_real_failure_not_success) ... ok
+test_real_worker_test_no_model (test_v62.V62.test_real_worker_test_no_model) ... ok
+test_receipt_not_extendable (test_v62.V62.test_receipt_not_extendable) ... ok
+test_restore_corrupted_receipt_from_disk (test_v62.V62.test_restore_corrupted_receipt_from_disk) ... ok
+test_retry_stays_in_actual_workspace (test_v62.V62.test_retry_stays_in_actual_workspace) ... ok
+test_status_no_model (test_v62.V62.test_status_no_model) ... ok
+test_syntax_real_and_no_execution (test_v62.V62.test_syntax_real_and_no_execution) ... ok
+test_unverified_model_summary_not_in_chat (test_v62.V62.test_unverified_model_summary_not_in_chat) ... ok
+test_cloud_failure_visible (test_v57.V57.test_cloud_failure_visible) ... ok
+test_launch_failure_visible (test_v57.V57.test_launch_failure_visible) ... ok
+test_missing_step (test_v57.V57.test_missing_step) ... ok
+test_no_step_query_to_mutation (test_v57.V57.test_no_step_query_to_mutation) ... ok
+test_numbered_build (test_v57.V57.test_numbered_build) ... ok
+test_numbered_status_no_model (test_v57.V57.test_numbered_status_no_model) ... ok
+test_other_workspace (test_v57.V57.test_other_workspace) ... ok
+test_receipt_no_false_claim (test_v57.V57.test_receipt_no_false_claim) ... ok
+test_success_empty_visible (test_v57.V57.test_success_empty_visible) ... ok
+test_worker_error_visible (test_v57.V57.test_worker_error_visible) ... ok
+test_chat_mode_explains_no_execution_without_model (test_v562.V562.test_chat_mode_explains_no_execution_without_model) ... ok
+test_continuation_keeps_prior_and_role_stops (test_v562.V562.test_continuation_keeps_prior_and_role_stops) ... ok
+test_exact_screenshot_routes_to_execution (test_v562.V562.test_exact_screenshot_routes_to_execution) ... ok
+test_followup_real_file_and_actual_test_execution (test_v562.V562.test_followup_real_file_and_actual_test_execution) ... ok
+test_missing_prior_does_not_invent_project (test_v562.V562.test_missing_prior_does_not_invent_project) ... ok
+test_no_false_implementation_done (test_v562.V562.test_no_false_implementation_done) ... 
+=== CODER ===
+@STUDIO@{"kind": "stage", "role": "coder"}
+@STUDIO@{"kind": "diagnostic", "role": "coder", "text": "No implementation changes verified: modify actual project files before marking done, or report why no change is needed."}
+@STUDIO@{"kind": "diagnostic", "role": "coder", "text": "No implementation changes verified: modify actual project files before marking done, or report why no change is needed."}
+ok
+test_previous_workspace_not_reused (test_v562.V562.test_previous_workspace_not_reused) ... ok
+test_readonly_does_not_escalate (test_v562.V562.test_readonly_does_not_escalate) ... ok
+test_repeated_followup_skips_old_irrelevant_answer (test_v562.V562.test_repeated_followup_skips_old_irrelevant_answer) ... ok
+test_variants_and_non_action (test_v562.V562.test_variants_and_non_action) ... ok
+test_copy_and_selection_hooks (test_v61.V61.test_copy_and_selection_hooks) ... ok
+test_help_entries_match_goal_dispatch (test_v61.V61.test_help_entries_match_goal_dispatch) ... ok
+test_native_select_enabled_and_drag_scoped (test_v61.V61.test_native_select_enabled_and_drag_scoped) ... ok
+test_auto_gate (test_v52.V52Chat.test_auto_gate) ... ok
+test_continue_when_length (test_v52.V52Chat.test_continue_when_length) ... ok
+test_delete_busy_blocked (test_v52.V52Chat.test_delete_busy_blocked) ... ok
+test_delete_chat_keeps_project_and_jobs (test_v52.V52Chat.test_delete_chat_keeps_project_and_jobs) ... ok
+test_delete_selected_and_migrate (test_v52.V52Chat.test_delete_selected_and_migrate) ... ok
+test_exhausted_continuation_explicit (test_v52.V52Chat.test_exhausted_continuation_explicit) ... ok
+test_legacy_message_id_migration (test_v52.V52Chat.test_legacy_message_id_migration) ... ok
+test_long_message_saved_no_truncation (test_v52.V52Chat.test_long_message_saved_no_truncation) ... ok
+test_manual_continue_appends_same_message (test_v52.V52Chat.test_manual_continue_appends_same_message) ... ok
+test_sync_modes_and_explicit_user_command (test_v52.V52Chat.test_sync_modes_and_explicit_user_command) ... ok
+test_auto_main_rejected_falls_back_to_branch (test_v52.V52Git.test_auto_main_rejected_falls_back_to_branch) ... ok
+test_auto_unreviewed_cumulative_changes_stay_branch (test_v52.V52Git.test_auto_unreviewed_cumulative_changes_stay_branch) ... ok
+test_branch_and_auto (test_v52.V52Git.test_branch_and_auto) ... ok
+test_concurrent_remote_update_lease_blocks (test_v52.V52Git.test_concurrent_remote_update_lease_blocks) ... ok
+test_failed_tests_refused (test_v52.V52Git.test_failed_tests_refused) ... ok
+test_main_backup_exact_tree_divergence (test_v52.V52Git.test_main_backup_exact_tree_divergence) ... ok
+test_rejected_atomic_push_leaves_main (test_v52.V52Git.test_rejected_atomic_push_leaves_main) ... ok
+test_actual_source_read (test_v55.V55.test_actual_source_read) ... ok
+test_cli_account_and_output (test_v55.V55.test_cli_account_and_output) ... ok
+test_cli_reject_non_account (test_v55.V55.test_cli_reject_non_account) ... ok
+test_github_routes (test_v55.V55.test_github_routes) ... ok
+test_import_dispatch (test_v55.V55.test_import_dispatch) ... ok
+test_media_real_http_all_formats (test_v55.V55.test_media_real_http_all_formats) ... ok
+test_media_routing (test_v55.V55.test_media_routing) ... ok
+test_no_false_read_success (test_v55.V55.test_no_false_read_success) ... ok
+test_real_git_clone_fixture (test_v55.V55.test_real_git_clone_fixture) ... ok
+test_reject_nested (test_v55.V55.test_reject_nested) ... ok
+test_workflow_consent (test_v55.V55.test_workflow_consent) ... ok
+test_budget_and_no_tools (test_v561.V561.test_budget_and_no_tools) ... ok
+test_dispatch_read_only_even_with_full_and_push (test_v561.V561.test_dispatch_read_only_even_with_full_and_push) ... ok
+test_exact_report_request (test_v561.V561.test_exact_report_request) ... ok
+test_local_inference_timeout (test_v561.V561.test_local_inference_timeout) ... ok
+test_partial_on_timeout_or_bad_response (test_v561.V561.test_partial_on_timeout_or_bad_response) ... ok
+test_repeated_read_only_stage_stops (test_v561.V561.test_repeated_read_only_stage_stops) ... 
+=== ARCHITECT ===
+@STUDIO@{"kind": "stage", "role": "architect"}
+@STUDIO@{"kind": "tool_result", "role": "architect", "action": {"op": "read", "path": "a.py"}, "result": {"error": null, "exit_code": null}}
+@STUDIO@{"kind": "tool_result", "role": "architect", "action": {"op": "read", "path": "a.py"}, "result": {"error": null, "exit_code": null}}
+@STUDIO@{"kind": "tool_result", "role": "architect", "action": {"op": "read", "path": "a.py"}, "result": {"error": null, "exit_code": null}}
+@STUDIO@{"kind": "tool_result", "role": "architect", "action": {"op": "read", "path": "a.py"}, "result": {"error": null, "exit_code": null}}
+ok
+test_scan_unique_actual_source (test_v561.V561.test_scan_unique_actual_source) ... ok
+
+----------------------------------------------------------------------
+Ran 72 tests in 7.828s
+
+OK

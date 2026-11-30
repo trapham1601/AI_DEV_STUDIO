@@ -1,0 +1,2 @@
+PASS: mouse selection, Ctrl+C copy event, selection persists on new message, user/AI/code/full chat copy, help search, insert without send, /help, F1, narrow layout, no JS errors. Chromium + real App dispatch; no model inference.
+Chromium: Goal objective + status visible, Enter sends /goal pause and /goal resume, real App dispatch, no JS errors. No inference.

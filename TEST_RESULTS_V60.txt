@@ -1,0 +1,8 @@
+V6.0 — split test runs on Linux, Python 3.13
+Legacy: 223 tests, 222 passed, 1 skipped (Windows 8.3).
+New: 11 tests, 11 passed.
+Combined: 234 tests, 233 passed, 1 skipped, 0 failures.
+One earlier combined run exceeded the environment timeout; no completed result was used from that run.
+Model inference mocked; actual file operations, Python subprocess tests and Git tests.
+
+Chromium: Goal objective + status visible, Enter sends /goal pause and /goal resume, real App dispatch, no JS errors. No inference.

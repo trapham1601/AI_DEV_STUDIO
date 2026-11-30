@@ -1,0 +1,42 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.build-venv/
+.pytest_cache/
+.mypy_cache/
+
+# Build and packaging output
+build/
+dist/
+installer/
+*.spec
+
+# Application/runtime data
+.ai-orchestrator/
+.ai-studio-tmp-*/
+jobs/
+logs/
+*.log
+startup-error-v5.log
+media-runtime/
+
+# Credentials and local configuration
+.env
+.env.*
+credentials.json
+secrets.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

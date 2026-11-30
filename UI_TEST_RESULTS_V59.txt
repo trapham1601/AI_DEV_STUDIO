@@ -1,0 +1,2 @@
+Chromium: steering confirmation + durable mailbox, single hunk revert on real Git, MCP panel; no page errors. Model not called.
+Chromium: plan/progress, queued send, remove queued request, Worktree button; no page errors. Real App dispatch, model not called.
