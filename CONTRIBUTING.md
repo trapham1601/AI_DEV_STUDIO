@@ -9,7 +9,7 @@ On Windows, create an isolated environment and install the development dependenc
 ```powershell
 py -3 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
-.\.venv\Scripts\python.exe -X utf8 -m unittest -v
+.\.venv\Scripts\python.exe -X utf8 -m unittest discover -s tests -v
 ```
 
 The real-model benchmark is separate from the deterministic suite and requires Ollama plus installed local models:

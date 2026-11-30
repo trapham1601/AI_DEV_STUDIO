@@ -1,5 +1,0 @@
-Enter/Shift+Enter, instant status, Full Access and Auto Push OK
-Dynamic model assignment and reset OK
-home errors []
-chat errors []
-light errors []

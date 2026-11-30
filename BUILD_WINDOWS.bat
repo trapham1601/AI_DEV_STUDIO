@@ -15,9 +15,9 @@ if not exist "%BUILDENV%\Scripts\python.exe" (
     if errorlevel 1 goto fail
 )
 set "PY=%BUILDENV%\Scripts\python.exe"
-"%PY%" -m pip install --upgrade "pyinstaller>=6.16,<7" psutil "Pillow>=11,<14" "pypdf>=5,<7" "pywebview>=6.2,<7" "pythonnet>=3.2,<4"
+"%PY%" -m pip install --upgrade "pyinstaller>=6.16,<7" psutil "pypdf>=5,<7" "pywebview>=6.2,<7" "pythonnet>=3.2,<4"
 if errorlevel 1 goto fail
-"%PY%" -X utf8 -m unittest -v
+"%PY%" -X utf8 -m unittest discover -s tests -v
 if errorlevel 1 goto fail
 "%PY%" -m PyInstaller --noconfirm --clean --onedir --windowed --name AIDevStudio --collect-all webview --collect-all pythonnet --hidden-import clr --hidden-import webview.platforms.winforms --hidden-import webview.platforms.edgechromium --icon studio.ico --add-data "config.json;." --add-data "config-lite.json;." --add-data "config-balanced.json;." --add-data "config-power.json;." --add-data "web;web" app_v5.py
 if errorlevel 1 goto fail
@@ -32,20 +32,8 @@ if not exist "dist\AIDevStudio\worker\AIStudioWorker.exe" goto fail
 if errorlevel 1 goto fail
 copy /Y INSTALL_MEDIA_RUNTIME.bat "dist\AIDevStudio\INSTALL_MEDIA_RUNTIME.bat" >nul
 copy /Y README.md "dist\AIDevStudio\README.md" >nul
-copy /Y V5_8_GUIDE.md "dist\AIDevStudio\V5_8_GUIDE.md" >nul
-copy /Y V6_0_GUIDE.md "dist\AIDevStudio\V6_0_GUIDE.md" >nul
-copy /Y V6_1_GUIDE.md "dist\AIDevStudio\V6_1_GUIDE.md" >nul
-copy /Y V6_2_GUIDE.md "dist\AIDevStudio\V6_2_GUIDE.md" >nul
-copy /Y V5_9_GUIDE.md "dist\AIDevStudio\V5_9_GUIDE.md" >nul
-copy /Y CODEX_ACCEPTANCE.md "dist\AIDevStudio\CODEX_ACCEPTANCE.md" >nul
-copy /Y PACKAGING.md "dist\AIDevStudio\PACKAGING.md" >nul
-copy /Y RESEARCH_GUIDE.md "dist\AIDevStudio\RESEARCH_GUIDE.md" >nul
-copy /Y V5_3_GUIDE.md "dist\AIDevStudio\V5_3_GUIDE.md" >nul
-copy /Y V5_4_GUIDE.md "dist\AIDevStudio\V5_4_GUIDE.md" >nul
-copy /Y COPILOT_WINDOWS.md "dist\AIDevStudio\COPILOT_WINDOWS.md" >nul
-copy /Y V5_6_2_GUIDE.md "dist\AIDevStudio\V5_6_2_GUIDE.md" >nul
-copy /Y V5_6_GUIDE.md "dist\AIDevStudio\V5_6_GUIDE.md" >nul
-copy /Y V5_5_GUIDE.md "dist\AIDevStudio\V5_5_GUIDE.md" >nul
+copy /Y RELEASE_NOTES.md "dist\AIDevStudio\RELEASE_NOTES.md" >nul
+xcopy "docs\*" "dist\AIDevStudio\docs\" /E /I /Y /Q >nul
 xcopy "media_workflows\*" "dist\AIDevStudio\media_workflows\" /E /I /Y /Q >nul
 echo Build complete: dist\AIDevStudio\AIDevStudio.exe
 echo Keep the entire AIDevStudio directory when sharing.

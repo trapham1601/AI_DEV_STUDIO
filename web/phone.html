@@ -1,1 +1,166 @@
-<!doctype html><html lang="vi" translate="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#171426"><meta name="google" content="notranslate"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="/phone.webmanifest"><link rel="apple-touch-icon" href="/phone-icon-192.png"><link rel="stylesheet" href="/phone.css"><title>Dev Studio Companion</title><script defer src="/phone.js"></script></head><body><main><header><span class="mark">&lt;/&gt;</span><div><b>Dev Studio</b><small>COMPANION</small></div><span class="signal" id="connection">Chưa kết nối</span></header><section id="pair" class="card"><h1>Thiết bị của bạn</h1><p>Nhập mã ghép nối đang hiển thị trong AI Dev Studio trên PC. Chỉ sử dụng đường dẫn HTTPS trong tailnet riêng.</p><label>Mã ghép nối<input id="token" type="password" autocomplete="off" spellcheck="false"></label><button id="connect">Kết nối thiết bị</button></section><div id="dashboard" hidden><section class="card hero"><small>WORKSPACE</small><h1 id="project">—</h1><p id="updated">—</p><div class="live" id="activity">—</div><button id="pause" disabled>Tạm dừng tại checkpoint</button></section><section class="card" id="command-card" hidden><h2>Giao nhiệm vụ</h2><p id="remote-policy"></p><label>Không gian làm việc<select id="target"></select></label><label>Chế độ<select id="mode"><option value="chat">Trao đổi</option><option value="build">Xây dựng</option></select></label><label>Yêu cầu<textarea id="command" rows="5" maxlength="6000" placeholder="Mô tả ý tưởng hoặc nhiệm vụ..."></textarea></label><button id="submit-command">Gửi nhiệm vụ</button><p id="receipt" role="status"></p><h3>Hội thoại gần nhất</h3><div id="replies"></div></section><section class="card"><h2>Agent đang làm việc</h2><div id="agents"></div></section><section class="card"><h2>Kiểm thử & đồng bộ</h2><div id="tests" class="stats"></div></section><section class="card"><h2>Lịch tự động</h2><div id="schedules"></div></section><section class="card"><h2>Kho kiến thức</h2><div id="learning"></div></section><section class="card"><h2>Thông báo</h2><div id="notices"></div></section><button id="disconnect" class="quiet">Ngắt kết nối trên điện thoại</button></div><p id="error" role="status"></p></main><dialog id="pause-dialog"><h2>Dev Studio Companion</h2><p>Tạm dừng khi AI hoàn thành thao tác hiện tại?</p><div class="actions"><button id="cancel" class="quiet">Hủy</button><button id="accept">Tạm dừng</button></div></dialog></body></html>
+<!doctype html>
+<html lang="vi" translate="no">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <meta name="theme-color" content="#171426">
+    <meta name="google" content="notranslate">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <link rel="manifest" href="/phone.webmanifest">
+    <link rel="apple-touch-icon" href="/phone-icon-192.png">
+    <link rel="stylesheet" href="/phone.css">
+    <title>
+    Dev Studio Companion
+    </title>
+    <script defer src="/phone.js">
+    </script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <span class="mark">
+        &lt;/&gt;
+        </span>
+        <div>
+          <b>
+          Dev Studio
+          </b>
+          <small>
+          COMPANION
+          </small>
+        </div>
+        <span class="signal" id="connection">
+        Chưa kết nối
+        </span>
+      </header>
+      <section id="pair" class="card">
+        <h1>
+          Thiết bị của bạn
+        </h1>
+        <p>
+          Nhập mã ghép nối đang hiển thị trong AI Dev Studio trên PC. Chỉ sử dụng đường dẫn HTTPS trong tailnet riêng.
+        </p>
+        <label>
+        Mã ghép nối
+        <input id="token" type="password" autocomplete="off" spellcheck="false">
+        </label>
+        <button id="connect">
+        Kết nối thiết bị
+        </button>
+      </section>
+      <div id="dashboard" hidden>
+        <section class="card hero">
+          <small>
+          WORKSPACE
+          </small>
+          <h1 id="project">
+            —
+          </h1>
+          <p id="updated">
+            —
+          </p>
+          <div class="live" id="activity">
+            —
+          </div>
+          <button id="pause" disabled>
+          Tạm dừng tại checkpoint
+          </button>
+        </section>
+        <section class="card" id="command-card" hidden>
+          <h2>
+            Giao nhiệm vụ
+          </h2>
+          <p id="remote-policy">
+          </p>
+          <label>
+          Không gian làm việc
+          <select id="target">
+          </select>
+          </label>
+          <label>
+          Chế độ
+          <select id="mode">
+            <option value="chat">
+              Trao đổi
+            </option>
+            <option value="build">
+              Xây dựng
+            </option>
+          </select>
+          </label>
+          <label>
+          Yêu cầu
+          <textarea id="command" rows="5" maxlength="6000" placeholder="Mô tả ý tưởng hoặc nhiệm vụ...">
+          </textarea>
+          </label>
+          <button id="submit-command">
+          Gửi nhiệm vụ
+          </button>
+          <p id="receipt" role="status">
+          </p>
+          <h3>
+            Hội thoại gần nhất
+          </h3>
+          <div id="replies">
+          </div>
+        </section>
+        <section class="card">
+          <h2>
+            Agent đang làm việc
+          </h2>
+          <div id="agents">
+          </div>
+        </section>
+        <section class="card">
+          <h2>
+            Kiểm thử & đồng bộ
+          </h2>
+          <div id="tests" class="stats">
+          </div>
+        </section>
+        <section class="card">
+          <h2>
+            Lịch tự động
+          </h2>
+          <div id="schedules">
+          </div>
+        </section>
+        <section class="card">
+          <h2>
+            Kho kiến thức
+          </h2>
+          <div id="learning">
+          </div>
+        </section>
+        <section class="card">
+          <h2>
+            Thông báo
+          </h2>
+          <div id="notices">
+          </div>
+        </section>
+        <button id="disconnect" class="quiet">
+        Ngắt kết nối trên điện thoại
+        </button>
+      </div>
+      <p id="error" role="status">
+      </p>
+    </main>
+    <dialog id="pause-dialog">
+      <h2>
+        Dev Studio Companion
+      </h2>
+      <p>
+        Tạm dừng khi AI hoàn thành thao tác hiện tại?
+      </p>
+      <div class="actions">
+        <button id="cancel" class="quiet">
+        Hủy
+        </button>
+        <button id="accept">
+        Tạm dừng
+        </button>
+      </div>
+    </dialog>
+  </body>
+</html>

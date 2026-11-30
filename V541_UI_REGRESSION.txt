@@ -1,4 +1,0 @@
-Unified AI Hub navigation, colored titlebar controls, AI limits and descriptions: OK
-Cloud Team consent, independent provider assignment and actual state label: OK
-Phone task form, real authenticated POST, new workspace, cloud and Git disabled: OK
-Chromium page errors: 0

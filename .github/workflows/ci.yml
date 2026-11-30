@@ -20,4 +20,4 @@ jobs:
       - name: Compile Python sources
         run: python -X utf8 -m compileall -q .
       - name: Run deterministic and host integration tests
-        run: python -X utf8 -m unittest -v
+        run: python -X utf8 -m unittest discover -s tests -v

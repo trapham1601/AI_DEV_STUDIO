@@ -1,4 +1,0 @@
-Cloud provider configuration closes, no duplicate panels, provider appears in chat: OK
-Direct cloud chat using connected team provider: OK (mock inference)
-Native media in Models, no Media tab: OK
-Responsive layout and no overlapping sticky navigation; Chromium errors: 0
